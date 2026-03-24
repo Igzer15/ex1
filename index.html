@@ -3,227 +3,334 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>VOGUE STYLE - Тренды Моды 2025</title>
+    <title>Zenless Zone Zero - Фанатский Портал</title>
     <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-    <!-- Header -->
     <header class="header">
-        <div class="header-top">
-            <span class="date">Январь 2025</span>
-            <nav class="top-nav">
-                <a href="#trends">Тренды</a>
-                <a href="#collections">Коллекции</a>
-                <a href="#street-style">Street Style</a>
-                <a href="#about">О нас</a>
+        <div class="container">
+            <nav class="nav">
+                <div class="logo">
+                    <span class="logo-text">ZZZ</span>
+                    <span class="logo-subtitle">ZONE ZERO</span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#home">Главная</a></li>
+                    <li><a href="#events">События</a></li>
+                    <li><a href="#characters">Персонажи</a></li>
+                    <li><a href="#news">Новости</a></li>
+                    <li><a href="#community">Сообщество</a></li>
+                </ul>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
             </nav>
         </div>
-        <div class="logo-container">
-            <h1 class="logo">VOGUE<span class="accent">STYLE</span></h1>
-        </div>
-        <p class="tagline">Ваш гид в мире высокой моды</p>
     </header>
 
-    <!-- Hero Section -->
-    <section class="hero">
-        <div class="hero-content">
-            <h2 class="hero-title">Тренды Сезона</h2>
-            <p class="hero-subtitle">Откройте для себя главные тенденции весна-лето 2025</p>
-            <a href="#trends" class="btn-primary">Смотреть коллекцию</a>
-        </div>
-    </section>
-
-    <!-- Trends Section -->
-    <section id="trends" class="trends-section">
-        <div class="section-header">
-            <h3 class="section-title">В МОДЕ СЕЙЧАС</h3>
-            <div class="divider"></div>
-        </div>
-        
-        <div class="trends-grid">
-            <article class="trend-card featured">
-                <div class="trend-image" style="background: linear-gradient(135deg, #f5e6d3 0%, #e8d5c4 100%);">
-                    <div class="trend-overlay">
-                        <span class="trend-tag">HOT</span>
-                    </div>
-                </div>
-                <div class="trend-content">
-                    <h4>Минимализм 2.0</h4>
-                    <p>Чистые линии, нейтральные тона и безупречный крой — основа современного гардероба</p>
-                    <span class="read-more">Читать далее →</span>
-                </div>
-            </article>
-
-            <article class="trend-card">
-                <div class="trend-image" style="background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);">
-                    <div class="trend-overlay">
-                        <span class="trend-tag">NEW</span>
-                    </div>
-                </div>
-                <div class="trend-content">
-                    <h4>Тёмная Романтика</h4>
-                    <p>Глубокие оттенки, кружево и драматичные силуэты</p>
-                    <span class="read-more">Читать далее →</span>
-                </div>
-            </article>
-
-            <article class="trend-card">
-                <div class="trend-image" style="background: linear-gradient(135deg, #ff6b6b 0%, #ee5a5a 100%);">
-                    <div class="trend-overlay">
-                        <span class="trend-tag">TRENDING</span>
-                    </div>
-                </div>
-                <div class="trend-content">
-                    <h4>Яркий Акцент</h4>
-                    <p>Смелые цветовые решения для тех, кто не боится выделяться</p>
-                    <span class="read-more">Читать далее →</span>
-                </div>
-            </article>
-
-            <article class="trend-card">
-                <div class="trend-image" style="background: linear-gradient(135deg, #c9a66b 0%, #b89558 100%);">
-                    <div class="trend-overlay">
-                        <span class="trend-tag">CLASSIC</span>
-                    </div>
-                </div>
-                <div class="trend-content">
-                    <h4>Золотой Блеск</h4>
-                    <p>Металлические оттенки и роскошные текстуры</p>
-                    <span class="read-more">Читать далее →</span>
-                </div>
-            </article>
-
-            <article class="trend-card">
-                <div class="trend-image" style="background: linear-gradient(135deg, #7fb069 0%, #6aa84f 100%);">
-                    <div class="trend-overlay">
-                        <span class="trend-tag">ECO</span>
-                    </div>
-                </div>
-                <div class="trend-content">
-                    <h4>Эко-ШиК</h4>
-                    <p>Устойчивая мода из натуральных материалов</p>
-                    <span class="read-more">Читать далее →</span>
-                </div>
-            </article>
-
-            <article class="trend-card">
-                <div class="trend-image" style="background: linear-gradient(135deg, #a8d8ea 0%, #8bc5d9 100%);">
-                    <div class="trend-overlay">
-                        <span class="trend-tag">FRESH</span>
-                    </div>
-                </div>
-                <div class="trend-content">
-                    <h4>Пастельная Мечта</h4>
-                    <p>Нежные оттенки для романтичных образов</p>
-                    <span class="read-more">Читать далее →</span>
-                </div>
-            </article>
-        </div>
-    </section>
-
-    <!-- Featured Article -->
-    <section class="featured-article">
-        <div class="article-container">
-            <div class="article-image" style="background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);">
-            </div>
-            <div class="article-content">
-                <span class="article-category">ЭКСПЕРТНОЕ МНЕНИЕ</span>
-                <h3>Как создать капсульный гардероб 2025</h3>
-                <p>Наши стилисты делятся секретами создания идеального базового гардероба, который подойдёт для любого случая</p>
-                <a href="#" class="btn-secondary">Читать статью</a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Street Style -->
-    <section id="street-style" class="street-style">
-        <div class="section-header">
-            <h3 class="section-title">STREET STYLE</h3>
-            <div class="divider"></div>
-            <p class="section-subtitle">Лучшие образы с улиц мировых столиц моды</p>
-        </div>
-        
-        <div class="street-gallery">
-            <div class="gallery-item" style="background: linear-gradient(45deg, #667eea 0%, #764ba2 100%);">
-                <div class="gallery-caption">
-                    <span>Париж</span>
-                    <h5>Шик на каждый день</h5>
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-overlay"></div>
+            <div class="container hero-content">
+                <h1 class="hero-title">ZENLESS<br><span class="orange">ZONE</span> ZERO</h1>
+                <p class="hero-subtitle">Добро пожаловать в Нью-Эриду — последний оплот человечества</p>
+                <div class="hero-buttons">
+                    <a href="#events" class="btn btn-primary">Ближайшие События</a>
+                    <a href="#characters" class="btn btn-secondary">Персонажи</a>
                 </div>
             </div>
-            <div class="gallery-item" style="background: linear-gradient(45deg, #f093fb 0%, #f5576c 100%);">
-                <div class="gallery-caption">
-                    <span>Милан</span>
-                    <h5>Итальянская элегантность</h5>
-                </div>
+            <div class="hero-decoration">
+                <div class="scan-line"></div>
             </div>
-            <div class="gallery-item" style="background: linear-gradient(45deg, #4facfe 0%, #00f2fe 100%);">
-                <div class="gallery-caption">
-                    <span>Нью-Йорк</span>
-                    <h5>Урбан стиль</h5>
-                </div>
-            </div>
-            <div class="gallery-item" style="background: linear-gradient(45deg, #43e97b 0%, #38f9d7 100%);">
-                <div class="gallery-caption">
-                    <span>Лондон</span>
-                    <h5>Британский шик</h5>
-                </div>
-            </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Newsletter -->
-    <section class="newsletter">
-        <div class="newsletter-content">
-            <h3>Подпишитесь на рассылку</h3>
-            <p>Получайте последние новости мира моды первыми</p>
-            <form class="newsletter-form">
-                <input type="email" placeholder="Ваш email" required>
-                <button type="submit" class="btn-primary">Подписаться</button>
-            </form>
-        </div>
-    </section>
+        <!-- Events Section -->
+        <section class="events" id="events">
+            <div class="container">
+                <h2 class="section-title"><span class="orange">●</span> БЛИЖАЙШИЕ СОБЫТИЯ</h2>
+                
+                <div class="countdown-container">
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="days">00</span>
+                        <span class="countdown-label">Дней</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="hours">00</span>
+                        <span class="countdown-label">Часов</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="minutes">00</span>
+                        <span class="countdown-label">Минут</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="seconds">00</span>
+                        <span class="countdown-label">Секунд</span>
+                    </div>
+                </div>
+                <p class="countdown-text">До начала следующего обновления</p>
 
-    <!-- Footer -->
-    <footer id="about" class="footer">
-        <div class="footer-content">
-            <div class="footer-logo">
-                <h2>VOGUE<span class="accent">STYLE</span></h2>
-                <p>Ваш проводник в мир высокой моды с 2025 года</p>
+                <div class="events-grid">
+                    <div class="event-card featured">
+                        <div class="event-badge">ГЛАВНОЕ</div>
+                        <div class="event-image" style="background: linear-gradient(135deg, #ff6b00 0%, #1a1a1a 100%);">
+                            <div class="event-icon">⚡</div>
+                        </div>
+                        <div class="event-content">
+                            <h3>Обновление 1.4 "Арена Пламени"</h3>
+                            <p class="event-date">15 Января 2025</p>
+                            <p class="event-description">Новый район Нью-Эриды, легендарные Прокси и эпические сражения в арене. Испытайте свою команду на прочность!</p>
+                            <ul class="event-features">
+                                <li>🎮 Новый игровой режим "Арена"</li>
+                                <li>👥 2 новых S-ранг персонажа</li>
+                                <li>🏆 Эксклюзивные награды</li>
+                                <li>📖 Новая сюжетная глава</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="event-card">
+                        <div class="event-image" style="background: linear-gradient(135deg, #ffffff 0%, #333333 100%);">
+                            <div class="event-icon">🎁</div>
+                        </div>
+                        <div class="event-content">
+                            <h3>Ивент "Зимний Фестиваль"</h3>
+                            <p class="event-date">20 Декабря - 5 Января</p>
+                            <p class="event-description">Праздничные задания, ограниченные скины и специальные бонусы для всех Прокси!</p>
+                        </div>
+                    </div>
+
+                    <div class="event-card">
+                        <div class="event-image" style="background: linear-gradient(135deg, #ff6b00 0%, #ff8c00 100%);">
+                            <div class="event-icon">⚔️</div>
+                        </div>
+                        <div class="event-content">
+                            <h3>Рейд Босс: Король Пустоты</h3>
+                            <p class="event-date">Каждую Субботу</p>
+                            <p class="event-description">Кооперативный рейд против могущественного врага из Пустоты. Соберите команду и получите уникальные награды!</p>
+                        </div>
+                    </div>
+
+                    <div class="event-card">
+                        <div class="event-image" style="background: linear-gradient(135deg, #666666 0%, #000000 100%);">
+                            <div class="event-icon">🎯</div>
+                        </div>
+                        <div class="event-content">
+                            <h3>Соревнование Прокси</h3>
+                            <p class="event-date">1-31 Января</p>
+                            <p class="event-description">Ежемесячный рейтинг лучших Прокси. Поднимитесь в топ и получите эксклюзивные титулы и награды!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Characters Section -->
+        <section class="characters" id="characters">
+            <div class="container">
+                <h2 class="section-title"><span class="orange">●</span> ПЕРСОНАЖИ</h2>
+                
+                <div class="character-tabs">
+                    <button class="tab-btn active" data-tab="all">Все</button>
+                    <button class="tab-btn" data-tab="fire">Огонь</button>
+                    <button class="tab-btn" data-tab="ice">Лёд</button>
+                    <button class="tab-btn" data-tab="electric">Электричество</button>
+                    <button class="tab-btn" data-tab="physical">Физический</button>
+                </div>
+
+                <div class="characters-grid">
+                    <div class="character-card" data-element="electric">
+                        <div class="character-rank S">S</div>
+                        <div class="character-image" style="background: linear-gradient(180deg, #ffaa00 0%, #1a1a1a 100%);">
+                            <div class="character-silhouette">⚡</div>
+                        </div>
+                        <div class="character-info">
+                            <h3>Анби Демара</h3>
+                            <p class="character-element">Электричество</p>
+                            <p class="character-role">Нападение</p>
+                        </div>
+                    </div>
+
+                    <div class="character-card" data-element="fire">
+                        <div class="character-rank S">S</div>
+                        <div class="character-image" style="background: linear-gradient(180deg, #ff4400 0%, #1a1a1a 100%);">
+                            <div class="character-silhouette">🔥</div>
+                        </div>
+                        <div class="character-info">
+                            <h3>Колледо</h3>
+                            <p class="character-element">Огонь</p>
+                            <p class="character-role">Защита</p>
+                        </div>
+                    </div>
+
+                    <div class="character-card" data-element="ice">
+                        <div class="character-rank A">A</div>
+                        <div class="character-image" style="background: linear-gradient(180deg, #00aaff 0%, #1a1a1a 100%);">
+                            <div class="character-silhouette">❄️</div>
+                        </div>
+                        <div class="character-info">
+                            <h3>Элли Нео</h3>
+                            <p class="character-element">Лёд</p>
+                            <p class="character-role">Поддержка</p>
+                        </div>
+                    </div>
+
+                    <div class="character-card" data-element="physical">
+                        <div class="character-rank S">S</div>
+                        <div class="character-image" style="background: linear-gradient(180deg, #ffffff 0%, #1a1a1a 100%);">
+                            <div class="character-silhouette">⚔️</div>
+                        </div>
+                        <div class="character-info">
+                            <h3>Билли Кид</h3>
+                            <p class="character-element">Физический</p>
+                            <p class="character-role">Нападение</p>
+                        </div>
+                    </div>
+
+                    <div class="character-card" data-element="electric">
+                        <div class="character-rank A">A</div>
+                        <div class="character-image" style="background: linear-gradient(180deg, #ffcc00 0%, #1a1a1a 100%);">
+                            <div class="character-silhouette">🔧</div>
+                        </div>
+                        <div class="character-info">
+                            <h3>Николь</h3>
+                            <p class="character-element">Электричество</p>
+                            <p class="character-role">Поддержка</p>
+                        </div>
+                    </div>
+
+                    <div class="character-card" data-element="fire">
+                        <div class="character-rank A">A</div>
+                        <div class="character-image" style="background: linear-gradient(180deg, #ff6600 0%, #1a1a1a 100%);">
+                            <div class="character-silhouette">🐼</div>
+                        </div>
+                        <div class="character-info">
+                            <h3>Пайпер</h3>
+                            <p class="character-element">Огонь</p>
+                            <p class="character-role">Нападение</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- News Section -->
+        <section class="news" id="news">
+            <div class="container">
+                <h2 class="section-title"><span class="orange">●</span> ПОСЛЕДНИЕ НОВОСТИ</h2>
+                
+                <div class="news-grid">
+                    <article class="news-card">
+                        <div class="news-date">25 Декабря 2024</div>
+                        <h3>Патчноут Версии 1.3</h3>
+                        <p>Подробное описание всех изменений, балансных правок и новых функций в последнем обновлении...</p>
+                        <a href="#" class="read-more">Читать далее →</a>
+                    </article>
+
+                    <article class="news-card">
+                        <div class="news-date">22 Декабря 2024</div>
+                        <h3>Тизер Новых Персонажей</h3>
+                        <p>Смотрите эксклюзивный тизер двух новых S-ранг персонажей, которые появятся в следующем обновлении...</p>
+                        <a href="#" class="read-more">Читать далее →</a>
+                    </article>
+
+                    <article class="news-card">
+                        <div class="news-date">20 Декабря 2024</div>
+                        <h3>Результаты Турнира Прокси</h3>
+                        <p>Поздравляем победителей ежемесячного турнира! Узнайте кто стал лучшим Прокси этого месяца...</p>
+                        <a href="#" class="read-more">Читать далее →</a>
+                    </article>
+
+                    <article class="news-card">
+                        <div class="news-date">18 Декабря 2024</div>
+                        <h3>Разработчики о Будущем Игры</h3>
+                        <p>Интервью с командой разработчиков о планах на 2025 год и новых игровых режимах...</p>
+                        <a href="#" class="read-more">Читать далее →</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Community Section -->
+        <section class="community" id="community">
+            <div class="container">
+                <h2 class="section-title"><span class="orange">●</span> СООБЩЕСТВО</h2>
+                
+                <div class="community-content">
+                    <div class="community-stats">
+                        <div class="stat-item">
+                            <span class="stat-number" id="playerCount">1,250,000+</span>
+                            <span class="stat-label">Активных Игроков</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">500+</span>
+                            <span class="stat-label">Гильдий</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">10,000+</span>
+                            <span class="stat-label">Ежедневных Миссий</span>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <h3>Присоединяйтесь к Нам</h3>
+                        <div class="social-buttons">
+                            <a href="#" class="social-btn discord">Discord</a>
+                            <a href="#" class="social-btn reddit">Reddit</a>
+                            <a href="#" class="social-btn twitter">Twitter/X</a>
+                            <a href="#" class="social-btn youtube">YouTube</a>
+                        </div>
+                    </div>
+
+                    <div class="newsletter">
+                        <h3>Подписка на Новости</h3>
+                        <p>Получайте последние новости о событиях, обновлениях и эксклюзивном контенте</p>
+                        <form class="newsletter-form" id="newsletterForm">
+                            <input type="email" placeholder="Ваш Email" required>
+                            <button type="submit" class="btn btn-primary">Подписаться</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-text">ZZZ</span>
+                    <p>Фанатский портал по Zenless Zone Zero</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Навигация</h4>
+                    <ul>
+                        <li><a href="#home">Главная</a></li>
+                        <li><a href="#events">События</a></li>
+                        <li><a href="#characters">Персонажи</a></li>
+                        <li><a href="#news">Новости</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Ресурсы</h4>
+                    <ul>
+                        <li><a href="#">База Данных</a></li>
+                        <li><a href="#">Гайды</a></li>
+                        <li><a href="#">Калькуляторы</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-disclaimer">
+                    <p>Этот сайт является фанатским проектом и не связан официально с HoYoverse.</p>
+                    <p>Zenless Zone Zero © HoYoverse. Все права принадлежат их владельцам.</p>
+                </div>
             </div>
             
-            <div class="footer-links">
-                <div class="footer-column">
-                    <h4>Разделы</h4>
-                    <ul>
-                        <li><a href="#trends">Тренды</a></li>
-                        <li><a href="#collections">Коллекции</a></li>
-                        <li><a href="#street-style">Street Style</a></li>
-                    </ul>
-                </div>
-                
-                <div class="footer-column">
-                    <h4>Компания</h4>
-                    <ul>
-                        <li><a href="#">О нас</a></li>
-                        <li><a href="#">Контакты</a></li>
-                        <li><a href="#">Реклама</a></li>
-                    </ul>
-                </div>
-                
-                <div class="footer-column">
-                    <h4>Соцсети</h4>
-                    <ul>
-                        <li><a href="#">Instagram</a></li>
-                        <li><a href="#">Pinterest</a></li>
-                        <li><a href="#">Telegram</a></li>
-                    </ul>
-                </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 ZZZ Fan Portal. Создано фанатами для фанатов.</p>
             </div>
-        </div>
-        
-        <div class="footer-bottom">
-            <p>&copy; 2025 VOGUE STYLE. Все права защищены.</p>
         </div>
     </footer>
 
