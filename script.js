@@ -25,9 +25,10 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    // Countdown Timer
+    // Countdown Timer - Updated for April 24, 2026
     function updateCountdown() {
-        const nextUpdate = new Date('2025-01-15T00:00:00');
+        // Next major event: Update 2.8 "Echo of the Void" on May 1, 2026
+        const nextUpdate = new Date('2026-05-01T10:00:00');
         const now = new Date();
         const diff = nextUpdate - now;
 
@@ -42,10 +43,17 @@ document.addEventListener('DOMContentLoaded', () => {
             document.getElementById('minutes').textContent = String(minutes).padStart(2, '0');
             document.getElementById('seconds').textContent = String(seconds).padStart(2, '0');
         } else {
+            // Event has started, show message
             document.getElementById('days').textContent = '00';
             document.getElementById('hours').textContent = '00';
             document.getElementById('minutes').textContent = '00';
             document.getElementById('seconds').textContent = '00';
+            const countdownText = document.getElementById('countdownEventName');
+            if (countdownText) {
+                countdownText.textContent = '🎉 Событие \"Эхо Пустоты\" уже началось! 🎉';
+                countdownText.style.color = '#ff6b00';
+                countdownText.style.fontWeight = 'bold';
+            }
         }
     }
 
@@ -182,7 +190,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 counterAnimated = true;
                 const playerCountEl = document.getElementById('playerCount');
                 if (playerCountEl) {
-                    animateCounter(playerCountEl, 1250000);
+                    animateCounter(playerCountEl, 3500000);
                 }
             }
         });
